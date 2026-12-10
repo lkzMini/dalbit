@@ -1,3 +1,5 @@
+> **Proyecto archivado.** Este juego de escritura de Hangul se reemplazó por [dalbit-korean](https://github.com/lkzMini/dalbit-korean) ([sitio](https://lkzmini.github.io/dalbit-korean/)), que reúne vocabulario, repaso espaciado, lectura y práctica de escritura. Este repositorio queda solo de referencia.
+
 # Dalbit · 달빛
 
 **Abrí `index.html` con doble clic y conservá la carpeta completa.** No requiere instalación, framework, build ni servidor. También funciona por HTTP; subí toda la carpeta si lo publicás.
